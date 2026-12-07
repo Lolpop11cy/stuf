@@ -1,0 +1,14 @@
+name: ZARanks
+version: 1.0.0
+main: net.zanetwork.ranks.ZARanks
+api-version: '1.21'
+description: Gives store ranks automatically after a Paystack purchase
+softdepend: [LuckPerms]
+commands:
+  zaranks:
+    description: ZARanks admin command
+    usage: /zaranks <poll|reload>
+    permission: zaranks.admin
+permissions:
+  zaranks.admin:
+    default: op

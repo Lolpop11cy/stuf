@@ -1,0 +1,10 @@
+BUILD ZARanks.jar WITHOUT INSTALLING MAVEN LOCALLY
+
+1. Create a GitHub repository and upload the contents of this ZIP.
+2. Open the repository's Actions tab.
+3. Select "Build ZARanks" and click "Run workflow" (or push a commit).
+4. When the workflow finishes successfully, open its run and download the
+   "ZARanks" artifact. It contains target/ZARanks.jar.
+
+The build uses Java 21 and Maven and downloads the Paper API dependency
+from the repository configured in pom.xml.

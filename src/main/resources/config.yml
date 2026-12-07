@@ -1,0 +1,17 @@
+# Your store address, no trailing slash
+api-url: "https://YOUR-SITE.vercel.app"
+# Must match the PLUGIN_KEY you set on Vercel
+plugin-key: "PASTE_PLUGIN_KEY_HERE"
+# How often to check the store for new purchases (minimum 10)
+poll-seconds: 30
+# Message shown to everyone when someone gets a rank. Leave "" to turn off.
+broadcast: "&d{player} &7just got {rank}&7! Thank you for supporting ZA-NETWORK!"
+ranks:
+  plus:
+    display: "&dPlus"
+    grant-command: "lp user {player} parent add plus"
+    revoke-command: "lp user {player} parent remove plus"
+  vip:
+    display: "&aVIP"
+    grant-command: "lp user {player} parent add vip"
+    revoke-command: "lp user {player} parent remove vip"
